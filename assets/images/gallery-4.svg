@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-label="Natural peace, Oregon scenery placeholder">
+  <rect width="300" height="400" fill="#8a5236"/>
+  <rect width="300" height="400" fill="#c17c54" opacity="0.55"/>
+  <path d="M0 300 L100 200 L160 260 L220 180 L300 280 L300 400 L0 400 Z" fill="#fff" opacity="0.12"/>
+  <circle cx="230" cy="90" r="30" fill="#fff" opacity="0.2"/>
+</svg>
