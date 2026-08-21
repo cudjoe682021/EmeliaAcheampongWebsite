@@ -43,7 +43,7 @@ const FAQS = [
 ];
 
 const GALLERY = [
-  { src: "assets/images/gallery-1.svg", alt: "Professional portrait of Emelia Acheampong", caption: "Professional portrait" },
+  { src: "assets/images/gallery-1.jpg", alt: "Professional portrait of Emelia Acheampong", caption: "Professional portrait" },
   { src: "assets/images/gallery-2.svg", alt: "Calm, welcoming therapy space", caption: "Calm, welcoming space" },
   { src: "assets/images/gallery-3.svg", alt: "Warm, comfortable seating area", caption: "Warm comfort" },
   { src: "assets/images/gallery-4.svg", alt: "Peaceful Oregon natural landscape", caption: "Natural peace, Oregon" }

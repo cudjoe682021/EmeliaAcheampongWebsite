@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-label="Professional portrait placeholder">
-  <rect width="300" height="400" fill="#4f5f4b"/>
-  <rect width="300" height="400" fill="#7f9478" opacity="0.55"/>
-  <circle cx="150" cy="150" r="55" fill="#fff" opacity="0.15"/>
-  <path d="M60 400c0-70 40-120 90-120s90 50 90 120z" fill="#fff" opacity="0.12"/>
-</svg>
