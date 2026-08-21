@@ -9,7 +9,29 @@ document.addEventListener("DOMContentLoaded", () => {
   setupMobileMenu();
   setupFaqToggle();
   setupContactForm();
+  setupScrollReveal();
 });
+
+function setupScrollReveal() {
+  const targets = document.querySelectorAll(".card, .approach-item");
+  if (!targets.length) return;
+
+  const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (prefersReducedMotion || !("IntersectionObserver" in window)) return;
+
+  targets.forEach(el => el.classList.add("reveal-ready"));
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("revealed");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15, rootMargin: "0px 0px -40px 0px" });
+
+  targets.forEach(el => observer.observe(el));
+}
 
 function setupTheme() {
   const themeToggle = document.getElementById("themeToggle");
@@ -45,6 +67,7 @@ function setupTheme() {
 function setupMobileMenu() {
   const menuBtn = document.getElementById("menuBtn");
   const navLinks = document.getElementById("navLinks");
+  if (!menuBtn || !navLinks) return; // simple legal pages have no mobile nav
   menuBtn.addEventListener("click", () => {
     const isOpen = navLinks.classList.toggle("open");
     menuBtn.setAttribute("aria-expanded", String(isOpen));

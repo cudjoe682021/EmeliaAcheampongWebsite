@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-label="Calm welcoming therapy space placeholder">
-  <rect width="300" height="400" fill="#a3794f"/>
-  <rect width="300" height="400" fill="#c9a97e" opacity="0.55"/>
-  <rect x="60" y="240" width="180" height="120" rx="10" fill="#fff" opacity="0.15"/>
-  <circle cx="150" cy="150" r="60" fill="#fff" opacity="0.12"/>
-</svg>

@@ -7,6 +7,12 @@
 <meta name="description" content="Compassionate virtual therapy for adults and seniors in Oregon. Emelia Acheampong, LCSW offers evidence-based counseling for anxiety, depression, grief, and more. Free 15-minute consultation.">
 <link rel="canonical" href="https://emeliaacheampong.com/">
 
+<!-- Favicons -->
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="/favicon-16.png" type="image/png" sizes="16x16">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
 <!-- Open Graph -->
 <meta property="og:type" content="website">
 <meta property="og:title" content="Emelia Acheampong, LCSW | Virtual Therapy in Oregon">
@@ -41,6 +47,17 @@
   ]
 }
 </script>
+
+<!--
+  ANALYTICS (not yet enabled):
+  There's currently no way to see visits or whether the consultation form is
+  converting. A privacy-respecting option that fits a therapy practice well is
+  Plausible (plausible.io) — no cookies, no personal data collected, GDPR-safe
+  by default. Once there's an account, add this one line here:
+    <script defer data-domain="emeliaacheampong.com" src="https://plausible.io/js/script.js"></script>
+  Netlify's own built-in Analytics (paid add-on, no code needed) is another option
+  if simplicity matters more than owning the data.
+-->
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -112,29 +129,20 @@
 </section>
 
 <section id="gallery" class="bg-alt">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">Gallery</span>
+  <div class="container gallery-feature">
+    <figure class="gallery-feature-photo">
+      <img src="assets/images/gallery-1.jpg" alt="Professional portrait of Emelia Acheampong" loading="lazy" width="600" height="800">
+    </figure>
+    <div class="gallery-feature-copy">
+      <span class="eyebrow">Meet Emelia</span>
       <h2>A space built for calm</h2>
-      <p>A glimpse into the practice &mdash; and the Oregon landscapes that inspire the work.</p>
-    </div>
-    <div class="gallery-grid" id="galleryGrid">
-      <figure class="gallery-item">
-        <img src="assets/images/gallery-1.jpg" alt="Professional portrait of Emelia Acheampong" loading="lazy" width="600" height="800">
-        <figcaption>Professional portrait</figcaption>
-      </figure>
-      <figure class="gallery-item">
-        <img src="assets/images/gallery-2.svg" alt="Calm, welcoming therapy space" loading="lazy" width="300" height="400">
-        <figcaption>Calm, welcoming space</figcaption>
-      </figure>
-      <figure class="gallery-item">
-        <img src="assets/images/gallery-3.svg" alt="Warm, comfortable seating area" loading="lazy" width="300" height="400">
-        <figcaption>Warm comfort</figcaption>
-      </figure>
-      <figure class="gallery-item">
-        <img src="assets/images/gallery-4.svg" alt="Peaceful Oregon natural landscape" loading="lazy" width="300" height="400">
-        <figcaption>Natural peace, Oregon</figcaption>
-      </figure>
+      <p>Every session is grounded in the same qualities, whether we're meeting virtually from your living room or discussing what brought you here.</p>
+      <ul class="value-list">
+        <li><span class="value-ico" aria-hidden="true">🌿</span><div><strong>Calm, welcoming presence</strong><span>A steady, judgment-free space from the first hello.</span></div></li>
+        <li><span class="value-ico" aria-hidden="true">🤍</span><div><strong>Built on trust</strong><span>Confidential, evidence-based care tailored to you.</span></div></li>
+        <li><span class="value-ico" aria-hidden="true">🏞️</span><div><strong>Rooted in Oregon</strong><span>Local understanding, delivered wherever you are in the state.</span></div></li>
+      </ul>
+      <p class="gallery-note">More photos of the practice coming soon.</p>
     </div>
   </div>
 </section>
@@ -189,6 +197,7 @@
         <li><span class="check" aria-hidden="true">✓</span><div><strong>60-minute</strong> virtual sessions in Pacific time (PDT)</div></li>
         <li><span class="check" aria-hidden="true">✓</span><div>Focused specifically on <strong>adults and seniors</strong></div></li>
       </ul>
+      <p class="license-note">Licensed by the <a href="https://www.oregon.gov/blsw/" target="_blank" rel="noopener noreferrer">Oregon Board of Licensed Social Workers</a> — you're welcome to verify Emelia's license directly with the board.</p>
     </div>
     <div class="insurance-box">
       <h3>Insurance accepted</h3>
@@ -205,6 +214,19 @@
   </div>
 </section>
 
+<!--
+  SCHEDULING UPGRADE (recommended next step):
+  Right now booking is a lead-capture form — the client submits and waits for a
+  reply to find a time. Once there's a Calendly (or Acuity/SimplePractice) account,
+  swap the <form class="contact-form">...</form> block below for that provider's
+  embed snippet, e.g. for Calendly:
+    <div class="calendly-inline-widget" data-url="https://calendly.com/your-handle/consultation"
+         style="min-width:320px;height:630px;"></div>
+    <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+  This lets clients pick a real open slot instantly instead of waiting on email
+  back-and-forth, which is usually the single biggest conversion improvement
+  available on a booking page like this one.
+-->
 <section id="book" class="bg-alt">
   <div class="container">
     <div class="booking">
@@ -240,8 +262,9 @@
             <input id="phone" name="phone" type="tel" autocomplete="tel">
           </div>
           <div class="form-row">
-            <label for="message">What brings you here?</label>
-            <textarea id="message" name="message" placeholder="A few sentences is plenty."></textarea>
+            <label for="message">Best time and way to reach you</label>
+            <textarea id="message" name="message" placeholder="E.g. weekday evenings, or call instead of email."></textarea>
+            <p class="field-hint">This form isn't a secure clinical channel — please save details about what you're going through for your confidential consultation call, rather than typing them here.</p>
           </div>
           <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Request Free Consultation →</button>
           <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
@@ -317,7 +340,7 @@
     </div>
   </div>
   <div class="footer-bottom">
-    <span>© <span id="year"></span> Emelia Acheampong, LCSW. All rights reserved.</span>
+    <span>© <span id="year"></span> Emelia Acheampong, LCSW. All rights reserved. · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a></span>
     <span>For informational purposes only — not a substitute for emergency care.</span>
   </div>
 </footer>
