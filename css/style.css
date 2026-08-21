@@ -236,7 +236,6 @@ nav {
 }
 .value-list strong { display: block; font-size: 0.98rem; margin-bottom: 2px; }
 .value-list span { font-size: 0.88rem; color: var(--ink-soft); }
-.gallery-note { font-size: 0.82rem; color: var(--ink-soft); font-style: italic; }
 
 /* SPECIALTIES / GRID CARDS */
 .card-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
