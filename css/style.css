@@ -293,6 +293,13 @@ nav {
 .booking h2 { color: #fff; font-size: clamp(1.8rem,3.5vw,2.4rem); margin-bottom: 16px; }
 .booking p { color: rgba(255,255,255,0.88); margin-bottom: 28px; }
 .booking-features { display: flex; flex-direction: column; gap: 14px; font-size: 0.92rem; font-weight: 500; }
+.booking-direct {
+  margin-top: 28px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.2);
+  display: flex; flex-direction: column; gap: 8px;
+}
+.booking-direct span { font-size: 0.82rem; color: rgba(255,255,255,0.75); text-transform: uppercase; letter-spacing: 0.06em; font-weight: 600; }
+.booking-direct a { color: #fff; font-weight: 600; font-size: 0.98rem; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(255,255,255,0.4); }
+.booking-direct a:hover { text-decoration-color: #fff; }
 
 .contact-form { background: rgba(255,255,255,0.97); border-radius: 18px; padding: 28px; color: var(--ink); }
 .form-row { margin-bottom: 16px; }
@@ -330,6 +337,9 @@ footer { background: var(--ink); color: var(--cream); padding: 64px 24px 32px; }
 .footer-grid p, .footer-grid a { color: rgba(250,247,241,0.65); font-size: 0.9rem; }
 .footer-grid ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
 .footer-grid a:hover { color: #fff; }
+.footer-contact { display: flex; flex-direction: column; gap: 4px; margin-bottom: 20px; }
+.footer-contact a { color: rgba(250,247,241,0.85); font-weight: 600; }
+.footer-contact a:hover { color: #fff; text-decoration: underline; }
 .crisis-box { background: rgba(193,124,84,0.18); border: 1px solid rgba(193,124,84,0.4); border-radius: 12px; padding: 16px; margin-top: 8px; }
 .crisis-box strong { color: var(--clay); display: block; margin-bottom: 4px; }
 .footer-bottom { max-width: 1120px; margin: 24px auto 0; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-size: 0.8rem; color: rgba(250,247,241,0.45); }
